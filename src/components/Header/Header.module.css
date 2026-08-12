@@ -1,0 +1,35 @@
+.header {
+    background-color: black;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    padding: 1.1em 10em;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: white;
+}
+
+.logo svg {
+    color: rgba(236, 198, 26, 0.945);
+    font-size: 2rem;
+}
+
+logo h1 {
+    margin: 0;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo:hover {
+    color: rgba(236, 198, 26, 0.945);
+}

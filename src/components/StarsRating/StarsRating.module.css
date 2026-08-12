@@ -1,0 +1,12 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+
+.container svg {
+    width: 20px;
+    height: 20px;
+    color: #f3eb00
+}

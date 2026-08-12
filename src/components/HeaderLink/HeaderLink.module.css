@@ -1,0 +1,10 @@
+.link {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.link:hover {
+    color: rgba(236, 198, 26, 0.945);
+
+}

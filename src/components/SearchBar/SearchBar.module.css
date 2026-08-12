@@ -1,0 +1,16 @@
+.search {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px 16px;
+
+  border: 1px solid #ccc;
+  border-radius: 8px;
+
+  font-size: 16px;
+  outline: none;
+  
+}
+
+.search:focus {
+  border-color: #e50914;
+}
